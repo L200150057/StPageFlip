@@ -27,6 +27,8 @@ export interface FlipSetting {
 
     /** Draw shadows or not when page flipping */
     drawShadow: boolean;
+    /** Draw shadows or not in the middle of page */
+    drawBookShadow: boolean;
     /** Flipping animation time */
     flippingTime: number;
 
@@ -70,6 +72,7 @@ export class Settings {
         minHeight: 0,
         maxHeight: 0,
         drawShadow: true,
+        drawBookShadow: true,
         flippingTime: 1000,
         usePortrait: true,
         startZIndex: 0,

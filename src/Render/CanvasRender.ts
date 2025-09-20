@@ -36,7 +36,9 @@ export class CanvasRender extends Render {
 
         if (this.bottomPage != null) this.bottomPage.draw();
 
-        this.drawBookShadow();
+        if (this.app.getSettings().drawBookShadow) {
+            this.drawBookShadow();
+        }
 
         if (this.flippingPage != null) this.flippingPage.draw();
 
